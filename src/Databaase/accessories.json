@@ -1,0 +1,245 @@
+{
+  "category": "Accessories",
+  "products": [
+    {
+      "id": 41,
+      "brand": "Fossil",
+      "category": "Accessories",
+      "gender": "Men",
+      "name": "Men's Accessorie Item 1",
+      "price": 800,
+      "sizes": [
+        "One Size"
+      ],
+      "image": "https://via.placeholder.com/200?text=Accessories+1"
+    },
+    {
+      "id": 42,
+      "brand": "Gucci",
+      "category": "Accessories",
+      "gender": "Women",
+      "name": "Women's Accessorie Item 2",
+      "price": 900,
+      "sizes": [
+        "One Size"
+      ],
+      "image": "https://via.placeholder.com/200?text=Accessories+2"
+    },
+    {
+      "id": 43,
+      "brand": "Coach",
+      "category": "Accessories",
+      "gender": "Men",
+      "name": "Men's Accessorie Item 3",
+      "price": 1000,
+      "sizes": [
+        "One Size"
+      ],
+      "image": "https://via.placeholder.com/200?text=Accessories+3"
+    },
+    {
+      "id": 44,
+      "brand": "Michael Kors",
+      "category": "Accessories",
+      "gender": "Women",
+      "name": "Women's Accessorie Item 4",
+      "price": 1100,
+      "sizes": [
+        "One Size"
+      ],
+      "image": "https://via.placeholder.com/200?text=Accessories+4"
+    },
+    {
+      "id": 45,
+      "brand": "Kate Spade",
+      "category": "Accessories",
+      "gender": "Men",
+      "name": "Men's Accessorie Item 5",
+      "price": 1200,
+      "sizes": [
+        "One Size"
+      ],
+      "image": "https://via.placeholder.com/200?text=Accessories+5"
+    },
+    {
+      "id": 46,
+      "brand": "Fossil",
+      "category": "Accessories",
+      "gender": "Women",
+      "name": "Women's Accessorie Item 6",
+      "price": 1300,
+      "sizes": [
+        "One Size"
+      ],
+      "image": "https://via.placeholder.com/200?text=Accessories+6"
+    },
+    {
+      "id": 47,
+      "brand": "Gucci",
+      "category": "Accessories",
+      "gender": "Men",
+      "name": "Men's Accessorie Item 7",
+      "price": 1400,
+      "sizes": [
+        "One Size"
+      ],
+      "image": "https://via.placeholder.com/200?text=Accessories+7"
+    },
+    {
+      "id": 48,
+      "brand": "Coach",
+      "category": "Accessories",
+      "gender": "Women",
+      "name": "Women's Accessorie Item 8",
+      "price": 1500,
+      "sizes": [
+        "One Size"
+      ],
+      "image": "https://via.placeholder.com/200?text=Accessories+8"
+    },
+    {
+      "id": 49,
+      "brand": "Michael Kors",
+      "category": "Accessories",
+      "gender": "Men",
+      "name": "Men's Accessorie Item 9",
+      "price": 1600,
+      "sizes": [
+        "One Size"
+      ],
+      "image": "https://via.placeholder.com/200?text=Accessories+9"
+    },
+    {
+      "id": 50,
+      "brand": "Kate Spade",
+      "category": "Accessories",
+      "gender": "Women",
+      "name": "Women's Accessorie Item 10",
+      "price": 1700,
+      "sizes": [
+        "One Size"
+      ],
+      "image": "https://via.placeholder.com/200?text=Accessories+10"
+    },
+    {
+      "id": 51,
+      "brand": "Fossil",
+      "category": "Accessories",
+      "gender": "Men",
+      "name": "Men's Accessorie Item 11",
+      "price": 1800,
+      "sizes": [
+        "One Size"
+      ],
+      "image": "https://via.placeholder.com/200?text=Accessories+11"
+    },
+    {
+      "id": 52,
+      "brand": "Gucci",
+      "category": "Accessories",
+      "gender": "Women",
+      "name": "Women's Accessorie Item 12",
+      "price": 1900,
+      "sizes": [
+        "One Size"
+      ],
+      "image": "https://via.placeholder.com/200?text=Accessories+12"
+    },
+    {
+      "id": 53,
+      "brand": "Coach",
+      "category": "Accessories",
+      "gender": "Men",
+      "name": "Men's Accessorie Item 13",
+      "price": 2000,
+      "sizes": [
+        "One Size"
+      ],
+      "image": "https://via.placeholder.com/200?text=Accessories+13"
+    },
+    {
+      "id": 54,
+      "brand": "Michael Kors",
+      "category": "Accessories",
+      "gender": "Women",
+      "name": "Women's Accessorie Item 14",
+      "price": 2100,
+      "sizes": [
+        "One Size"
+      ],
+      "image": "https://via.placeholder.com/200?text=Accessories+14"
+    },
+    {
+      "id": 55,
+      "brand": "Kate Spade",
+      "category": "Accessories",
+      "gender": "Men",
+      "name": "Men's Accessorie Item 15",
+      "price": 2200,
+      "sizes": [
+        "One Size"
+      ],
+      "image": "https://via.placeholder.com/200?text=Accessories+15"
+    },
+    {
+      "id": 56,
+      "brand": "Fossil",
+      "category": "Accessories",
+      "gender": "Women",
+      "name": "Women's Accessorie Item 16",
+      "price": 2300,
+      "sizes": [
+        "One Size"
+      ],
+      "image": "https://via.placeholder.com/200?text=Accessories+16"
+    },
+    {
+      "id": 57,
+      "brand": "Gucci",
+      "category": "Accessories",
+      "gender": "Men",
+      "name": "Men's Accessorie Item 17",
+      "price": 2400,
+      "sizes": [
+        "One Size"
+      ],
+      "image": "https://via.placeholder.com/200?text=Accessories+17"
+    },
+    {
+      "id": 58,
+      "brand": "Coach",
+      "category": "Accessories",
+      "gender": "Women",
+      "name": "Women's Accessorie Item 18",
+      "price": 2500,
+      "sizes": [
+        "One Size"
+      ],
+      "image": "https://via.placeholder.com/200?text=Accessories+18"
+    },
+    {
+      "id": 59,
+      "brand": "Michael Kors",
+      "category": "Accessories",
+      "gender": "Men",
+      "name": "Men's Accessorie Item 19",
+      "price": 2600,
+      "sizes": [
+        "One Size"
+      ],
+      "image": "https://via.placeholder.com/200?text=Accessories+19"
+    },
+    {
+      "id": 60,
+      "brand": "Kate Spade",
+      "category": "Accessories",
+      "gender": "Women",
+      "name": "Women's Accessorie Item 20",
+      "price": 2700,
+      "sizes": [
+        "One Size"
+      ],
+      "image": "https://via.placeholder.com/200?text=Accessories+20"
+    }
+  ]
+}
